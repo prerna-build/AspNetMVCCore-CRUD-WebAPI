@@ -1,0 +1,22 @@
+## Visual Studio specific (Fixes your permission error)
+.vs/
+
+## Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Bb]in/
+[Oo]bj/
+
+## ASP.NET Core
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+## User-specific files (Secrets & Local settings)
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+appsettings.Development.json
